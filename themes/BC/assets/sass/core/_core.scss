@@ -119,6 +119,24 @@ table.table {
     }
 }
 
+// Icon background style for scroll to top button
+.icon-bg {
+    background-color: #245c8a;
+    color: #ffffff;
+    width: 3rem; // 36px
+    height: 3rem; // 36px
+    border-radius: .5rem; // 8px
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #fff;
+
+    &:hover,
+    &:focus {
+        background-color: #23527c;
+    }
+}
+
 // unsure
 .caption-link {
     position: absolute;
