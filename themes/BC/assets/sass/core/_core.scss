@@ -119,21 +119,33 @@ table.table {
     }
 }
 
-// Icon background style for scroll to top button
-.icon-bg {
-    background-color: #245c8a;
-    color: #ffffff;
-    width: 3rem; // 36px
-    height: 3rem; // 36px
-    border-radius: .5rem; // 8px
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 2px solid #fff;
+// Scroll to top button
+#s-lib-scroll-top {
+    z-index: 10;
+    right: 3rem; // 48px
 
-    &:hover,
-    &:focus {
-        background-color: #23527c;
+    .icon-bg {
+        background-color: #245c8a;
+        color: #ffffff;
+        width: 3rem; // 48px
+        height: 3rem; // 48px
+        border-radius: .5rem; // 8px
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid #ffffff;
+
+        &:hover,
+        &:focus {
+            background-color: #23527c;
+        }
+    }
+}
+
+@media (min-width: 901px) {
+    // reposition scroll-to-top button
+    #s-lib-scroll-top {
+        bottom: 25%;
     }
 }
 
