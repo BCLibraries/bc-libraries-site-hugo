@@ -401,6 +401,14 @@ img.center {
     background-color: #eef;
 }
 
+#s-lg-page-prevnext {
+    margin: 0;
+
+    ul.navigation {
+        padding: .625rem 0; // 10px 0
+    }
+}
+
 /* CODE FOR BURNS HOMEPAGE AND JOBS HOMEPAGE */
 
 // Not found in LibGuides
