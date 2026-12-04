@@ -37,10 +37,12 @@
             {{ end }}
 
             {{/* add maroon bar to header */}}
-            {{ partial "bclib-header.html" . }}
+            {{/* {{ partial "bclib-header.html" . }} */}}
 
             {{/* add mega menu to header */}}
-            {{ partial "megamenu/megamenu.html" . }}
+            {{/* {{ partial "megamenu/megamenu.html" . }} */}}
+
+            {{ partial "bclib-header-simplified.html" . }}
 
             <h1 class="visually-hidden">{{ .Title }}</h1>
         </header>
