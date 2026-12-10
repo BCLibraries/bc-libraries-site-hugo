@@ -42,37 +42,8 @@
             }
         }
     }
-
-    #main-navbar {
-        border-top: 1px solid #e2e2e2;
-    }
-
-    .navbar-nav {
-        display: inline-block;
-
-        .nav-item {
-            display: inline-block;
-
-            .nav-link {
-                font-size: .9em;
-                color: #716358;
-                text-transform: uppercase;
-                padding: .875rem .625rem .8125rem .625rem; // 14px 10px 13px 10px
-                text-decoration: none;
-
-                &:hover {
-                    color: white;
-                    background: #534741;
-                }
-
-                &:focus {
-                    color: white;
-                    background: #467181;
-                }
-            }
-        }
-    }
 }
+
 .graybar {
     background-color: #726158;
     height: 1.25rem; // 20px
