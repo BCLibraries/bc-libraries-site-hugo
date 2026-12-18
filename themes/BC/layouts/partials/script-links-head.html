@@ -6,7 +6,7 @@
 {{ $bootstrap_js := resources.Get "js/bootstrap-5.3.5.min.js" }}
 
 {{/* Bundle all the scripts */}}
-{{ $all_scripts := slice $jquery_js $bootstrap_js $moment_js }}
+{{ $all_scripts := slice $jquery_js $bootstrap_js }}
 {{ $bundled_scripts := $all_scripts | resources.Concat "js/site-scripts-head.js" }}
 
 {{/* Minify and fingerprint the bundled scripts */}}
