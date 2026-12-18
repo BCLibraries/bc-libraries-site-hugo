@@ -1,0 +1,91 @@
+@use 'variables/colors' as *;
+
+#bc-footer {
+    background: $bc-primary-dark-red;
+    padding: 1rem 0;
+    margin-top: 0;
+    color: $white-text;
+
+    .bc-footer-img {
+        display: flex;
+        justify-content: center;
+    }
+
+    .bc-footer-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        .bc-footer-links {
+            display: flex;
+            flex-direction: column;
+
+            ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-wrap: wrap;
+                gap: .5rem 1.25rem; // 8px 20px
+
+                li {
+                    border-color: #856768;
+                    font-size: .6875rem; // 11px
+                    font-weight: 500;
+                    letter-spacing: 0;
+                    color: $white-text;
+                    text-transform: uppercase;
+                    padding-right: 1.25rem; // 20px
+                    border-right: solid 1px $white-body;
+                    display: inline-block;
+
+                    a {
+                        font-size: .6875rem; // 11px
+                        font-weight: 500;
+                        color: $white-text;
+                        letter-spacing: 1px;
+
+                        &:hover,
+                        &:focus {
+                            color: $bc-primary-light-gold;
+                            text-decoration: none;
+                        }
+                    }
+
+                    &:last-child {
+                        padding-right: 0;
+                        margin-right: 0;
+                        border-right: none;
+                    }
+                }
+            }
+        }
+
+        .bc-footer-copyright {
+            font-size: .6875rem; // 11px
+            font-weight: 400;
+            letter-spacing: 0;
+            color: $light-gray;
+            display: flex;
+        }
+    }
+}
+
+// Remove border/margin/padding for the third list item on smaller screens
+@media (max-width: 991px) {
+    #bc-footer {
+        .bc-footer-content {
+            .bc-footer-links {
+                ul {
+                    li {
+                        &:nth-child(3) {
+                            border: 0;
+                            margin-right: 0;
+                            padding-right: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

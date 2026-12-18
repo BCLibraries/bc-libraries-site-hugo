@@ -1,8 +1,40 @@
-// Styles used on libguides.bc.edu.
-@import 'variables/colors';
+// Styles used on libguides.bc.edu
+@use 'variables/colors' as *;
 
-@import 'refresh_clean';
-@import 'megamenu_clean';
-@import 'footer_clean';
-@import 'libguides-styles';
-@import 'notification';
+// Core stylesheets
+//
+@import 'core/core';
+@import 'core/bootstrap_override';
+@import 'core/component_ask_us_widget';
+@import 'core/component_card';
+@import 'core/component_aal_card';
+@import 'core/component_library_card';
+@import 'core/component_hours';
+@import 'core/notifications';
+@import 'core/header_bc';
+@import 'core/megamenu';
+@import 'core/footer_bc';
+@import 'core/footer_lib';
+
+// Unused/deprecated stylesheets
+//
+// @import 'core/component_aal_card_old';
+// @import 'core/component_megamenu_yamm';
+
+// LibGuides stylesheets
+//
+@import 'libapps/bs5_libguides_styles';
+@import 'libapps/libguides_side_nav';
+@import 'libapps/libguides_edit_mode';
+@import 'libapps/libguides_edit_mode_widgets';
+@import 'libapps/libguides_print';
+@import 'libapps/libguides_page_employment';
+@import 'libapps/libguides_group_burns';
+
+// Simplified header styles
+//
+@import 'libapps/libapps_header_simplified';
+
+// Support BS3 panel styles
+@import 'libapps/libguides_panel';
+@import 'core/component_aal_card_old';

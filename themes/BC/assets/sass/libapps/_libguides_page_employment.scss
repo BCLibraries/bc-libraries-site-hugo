@@ -1,0 +1,358 @@
+// Employment guide
+// https://libguides.bc.edu/employment
+
+// Page navigation menu
+#employment-menu.navbar-wrapper {
+    position: relative;
+    z-index: 1;
+    margin-top: 0;
+    margin-bottom: -2.25rem; // 1.5rem + .75rem
+
+    &.isStuck{
+        left: 0px;
+        width: 100%;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    &:not(.isStuck) {
+        .container {
+            padding-left: 0;
+            padding-right: 0;
+        }
+    }
+
+    .navwrapper {
+        border-bottom: 1px solid #790009;
+    }
+
+    .navbar {
+        background: #B29D6C;
+
+        ul.navbar-nav {
+            justify-content: flex-start;
+            width: 100%;
+            gap: 1.5rem 0;
+
+            li.nav-item {
+                padding: 0;
+
+                a {
+                    color: #fff;
+                    padding: .5rem;
+
+                    &:hover,
+                    &:focus,
+                    &:focus-visible {
+                        color: #0A64A4;
+                        display: inline;
+                    }
+                }
+
+                &.active {
+                    a {
+                        color: #fff;
+                        background: #790009;
+
+                        &:hover,
+                        &:focus,
+                        &:focus-visible {
+                            background: #790009;
+                            color: #fff;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Used inside image blocks
+.inner {
+    .text {
+        padding:20px 0 0 16px; font-size:18px; line-height:24px;
+    }
+
+    .image {
+        position: relative;
+        width: 100%;
+
+        p span {
+            color: #fff;
+        }
+
+        h2 span {
+            color: #fff;
+            font-size: 1.5rem;
+            background: rgb(0, 0, 0); // fallback color
+            background: rgba(0, 0, 0, 0.8);
+            padding: .5rem; // 8px
+        }
+    }
+
+    img {
+        height: auto!important;
+    }
+
+    p {
+        background: none repeat scroll 0 0 rgba(0, 0, 0, 0.6);
+        bottom: 0;
+        display: inline-block;
+        left: 0;
+        margin: 0;
+        padding: .5rem .5rem .5rem .25rem; // 8px 8px 8px 4px
+        position: absolute;
+        right: 0;
+        width: 100%;
+    }
+}
+
+// Remove margins for .s-lib-box-content
+.s-lib-box-content {
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.anchor {
+    height: 0;
+    scroll-margin-top: 3rem; // 48px
+}
+
+// At about 1007px the navbar links wrap around, adjust the scroll margin for anchors accordingly
+@media (max-width: 1007px) {
+    .anchor {
+        scroll-margin-top: 7.625rem; // 122px
+    }
+}
+
+.segment {
+    padding: 2.5rem 1.25rem; // 40px 20px
+    margin: 0;
+    position: relative;
+}
+
+#topreasons-content {
+    background-color: #EAEAEA;
+    margin-bottom: 2rem; // 32px
+}
+
+#jobs-content {
+    background-color: #B29D6C;
+
+    #tabs.ui-tabs {
+        border: none;
+        background: none;
+
+        .ui-tabs-nav {
+            padding: 0;
+
+            li {
+                margin-right: .75rem; // 12px
+                background: none;
+                background-color: #fff !important;
+                border-color: #fff !important;
+
+                a {
+                    padding-left: 3rem; // 48px
+                    padding-right: 3rem; // 48px
+                }
+
+                &.ui-tabs-active,
+                &.ui-tabs-active a,
+                &.ui-state-active {
+                    background: none;
+                    background-color: #EAEAEA !important;
+                    border-color: #EAEAEA !important;
+                }
+            }
+        }
+
+        .ui-widget-header {
+            background: none;
+            border: none;
+        }
+
+        .ui-tabs-panel {
+            min-height: 18.75rem; // 300px
+            background-color: #EAEAEA;
+            padding-top:1.875rem; // 30px
+        }
+    }
+
+    p {
+        padding: .5rem 0 .5rem 2.5rem; // 8px 0 8px 40px
+        font-size: 1.125rem; // 18px
+    }
+
+    img.acrl-logo {
+        position: absolute;
+        right: 1.25rem; // 20px
+        top: 1rem; // 16px
+        width: auto !important;
+        height: 5.615rem !important; // 90px
+    }
+}
+
+#applicationprocess-content {
+    background-color: #32758f;
+
+    .ui-accordion {
+        padding-bottom:0px;
+    
+        .ui-accordion-header {
+            padding: 1.25rem 0 1.25rem 1.875rem; // 20px 0 20px 30px
+            background: none;
+            background-color: #EAEAEA; 
+            color: #000;
+        }
+
+        .ui-accordion-content {
+            cursor: default;
+        }
+    }
+}
+
+#livinginboston-content {
+    background-color: #EAEAEA;
+
+    .inner {
+        p {
+            text-align: center;
+        }
+    }
+
+    .livinginboston-container {
+        a {
+            color: #000; text-decoration: underline;
+
+            &:hover,
+            &:focus {
+                color: #337ab7;
+            }
+        }
+
+        img {
+            width: 100%;
+        }
+
+        #livinginboston-housing .back {
+            background-color: #6e928a;
+        }
+
+        #livinginboston-transportation .back {
+            background-color: #fff;
+        }
+
+        #livinginboston-weather .back {
+            background-color: #b1eaee;
+        }
+
+        #livinginboston-recommendations .back {
+            background-color: #e9ebd4;
+        }
+    }
+}
+
+#whyboston-content {
+    background-color: #4A777A;
+
+    &.segment {
+        display: flex;
+        gap: 1.5rem 0; // 24px 0
+    }
+}
+
+// Reasons sections
+.reasons-container {
+    margin-bottom: 2rem;
+
+    .reason {
+        padding-top: 1rem;
+        background-color: #eaeaea; 
+
+        .fa {
+            font-size: 6.25rem; // 100px
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        p {
+            padding-top: 1rem;
+        }
+
+        &#reasons-community {
+            background-color: #CCC;
+        }
+    }
+}
+
+// Toggle cards
+.box-toggle {
+    .front {
+        cursor:pointer;
+    }
+
+    .back {
+        position: relative;
+        padding: 1.125rem 1.25rem 1.25rem; // 18px 20px 20px
+        // font-size: 1.125rem;
+        background-color: #CCC;
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            list-style: none;
+            margin: 0;
+            padding: 1rem 0 0 0;
+            text-align: left;
+        }
+
+        i.close {
+            position: absolute;
+            top: .75rem; // 12px
+            right: 0px;
+            cursor: pointer;
+            opacity: .7;
+            z-index: 10000;
+
+            &:hover {
+                opacity: 1;
+            }
+        }
+
+        .fa {
+            font-size: 1.375rem; // 22px
+            margin-right: .25rem; // 4px
+            vertical-align: middle;
+            width: 2rem; // 32px
+        }
+
+        .fill {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    .short,
+    .mobile {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .box-toggle {
+        .link,
+        .full {
+            display: none;
+        }
+
+        .short,
+        .mobile {
+            display: inline-block;
+        }
+    }
+}

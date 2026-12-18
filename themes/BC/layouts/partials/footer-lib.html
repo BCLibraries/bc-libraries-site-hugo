@@ -1,9 +1,9 @@
 <!-- LIBRARY FOOTER START -->
-<h3 class="sr-only sr-only-focusable">Libraries footer</h3>
-<div id="lib-footer" data-tag="ga-tag">
+<h3 class="visually-hidden">Libraries footer</h3>
+<div id="lib-footer" class="pt-4 pb-2" data-tag="ga-tag">
     <div class="container">
         <div class="row">
-            <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 address-wrap">
+            <div class="col-lg-3 col-md-3 col-6 address-wrap order-1 order-md-1">
                 <div class="address">
                     <h4 class="orgname">Boston College Libraries</h4>
                     <a href="https://www.google.com/maps/place/140+Commonwealth+Avenue,+Chestnut+Hill,+MA+02467/@42.3364909,-71.1725963,17.37z/data=!4m5!3m4!1s0x89e37860e3b651e5:0x9d50126b40ea51e4!8m2!3d42.3367006!4d-71.1714299">
@@ -11,31 +11,31 @@
                         <span>Chestnut Hill, MA 02467<br></span>
                     </a>
                 </div>
-                <div class="phone-numbers">
+                <div class="phone-numbers pt-3">
                     <div class="phone-pair"><p class="phone-label">O'Neill Circulation: </p> <p class="phone-number"><a href="tel:+16175528038">617-552-8038</a></p></div>
                     <div class="phone-pair"><p class="phone-label">O'Neill Reference: </p> <p class="phone-number"><a href="tel:+16175524472">617-552-4472</a></p></div>
                     <div class="phone-pair"><p class="phone-label">Administration: </p> <p class="phone-number"><a href="tel:+16175524470">617-552-4470</a></p></div>
                 </div>
-                <div class="lib-footer-links">
-                    <span><a href="https://libguides.bc.edu/accessibility">Library Accessibility</a><a href="https://libguides.bc.edu/privacy">Privacy</a></span>
+                <div class="lib-footer-links pt-3">
+                    <a href="https://libguides.bc.edu/accessibility">Library Accessibility</a><span class="pipe"></span><a href="https://libguides.bc.edu/privacy">Privacy</a>
                 </div>
                 <div class="ihs-logo"><a href="https://www.bc.edu/bc-web/jesuit-catholic.html"><img alt="The Society of Jesus (Jesuits) logo" src="{{ .Site.Params.imageBaseURL }}/ihs-logo.svg" loading="lazy"></a></div>
             </div>
 
-            <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 social-wrap">
-                <div id="socialmedia" class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="col-lg-3 col-md-3 col-6 social-wrap order-2 order-md-3">
+                <div id="socialmedia" class="col-lg-12 col-md-12 col-12">
                     <h4>Connect With Us</h4>
                     <ul>
-                        <li><a href="https://libguides.bc.edu/publications" title="Boston College Library Blogs" class="" id="media_news"><span class="accessibility-text">Blogs</span></a></li>
-                        <li><a href="https://www.facebook.com/ONeillLibrary/" title="O'Neill Library Facebook" class="" id="media_facebook"><span class="accessibility-text">Facebook</span></a></li>
-                        <!--li><a href="https://www.flickr.com/photos/bc-burnslibrary/" title="Burns Library Flickr Page" class="" id="media_flickr"><span class="accessibility-text">Flickr</span></a></li-->
-                        <li><a href="https://twitter.com/ONeillLibrary" title="O'Neill Library on Twitter" class="" id="media_twitter"><span class="accessibility-text">Twitter</span></a></li>
-                        <li><a href="https://www.youtube.com/user/BostonCollegeLib" title="Boston College Library on YouTube" class="" id="media_youtube"><span class="accessibility-text">YouTube</span></a></li>
-                        <li><a href="https://www.instagram.com/oneilllibrary/" title="O'Neill Library on Instagram" class="" id="media_instagram"><span class="accessibility-text">Instagram</span></a></li>
+                        <li><a href="https://libguides.bc.edu/publications" title="Boston College Library Blogs" class="" id="media_news"><span class="visually-hidden">Blogs</span></a></li>
+                        <li><a href="https://www.facebook.com/ONeillLibrary/" title="O'Neill Library Facebook" class="" id="media_facebook"><span class="visually-hidden">Facebook</span></a></li>
+                        <!--li><a href="https://www.flickr.com/photos/bc-burnslibrary/" title="Burns Library Flickr Page" class="" id="media_flickr"><span class="visually-hidden">Flickr</span></a></li-->
+                        <li><a href="https://twitter.com/ONeillLibrary" title="O'Neill Library on Twitter" class="" id="media_twitter"><span class="visually-hidden">Twitter</span></a></li>
+                        <li><a href="https://www.youtube.com/user/BostonCollegeLib" title="Boston College Library on YouTube" class="" id="media_youtube"><span class="visually-hidden">YouTube</span></a></li>
+                        <li><a href="https://www.instagram.com/oneilllibrary/" title="O'Neill Library on Instagram" class="" id="media_instagram"><span class="visually-hidden">Instagram</span></a></li>
                     </ul>
                 </div>
 
-                <div class="quick-links col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="quick-links col-lg-12 col-md-12 col-12">
                     <h4>Quick Links</h4>
                     <ul>
                         <li><a href="https://libcal.bc.edu/reserve/oneill">Study Rooms</a></li>
@@ -50,7 +50,7 @@
                 </div>    
             </div>
 
-            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 hours-wrap">
+            <div class="col-lg-6 col-md-6 col-12 hours-wrap order-3 order-md-2">
                 <h4 class="hours"><a href="https://libguides.bc.edu/hours">Hours</a></h4>
                 <div class="hours-todays-date">{{ now.Format "January 2, 2006"}}</div>
                 {{ partial "todays-library-hours" . }}

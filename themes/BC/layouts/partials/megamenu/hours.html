@@ -1,20 +1,26 @@
+<!-- BEGIN Hours menu dropdown -->
+
 <div class="row">
-    <!-- All hours -->
-    <ul class="col-sm-12 col-md-10 col-md-offset-1 hours_menu_list">
-        <li>
-            <div class="hours-todays-date-container">
-                Library hours for <span class="hours-todays-date">{{ now.Format "January 2, 2006"}}</span>
+    <div class="col-12 col-lg-10 offset-0 offset-lg-1">
+        <div class="hours-todays-date-container">Library hours for <span class="hours-todays-date">{{ now.Format "January 2, 2006"}}</span>
+            <div class="table-hours">
+                <!--div class="alert alert-info alert-hours" role="alert"><i class="fa fa-exclamation-circle"></i> </div-->
+                {{ partial "todays-library-hours.html" . }}
             </div>
-            {{ partial "todays-library-hours.html" . }}
-        </li>
-    </ul>
-    <div class="col-sm-12 col-md-10 col-md-offset-1 hours_menu_list occupancy-link">
-        <a href="https://app.safespace.io/api/display/live-occupancy/f7b3db8a?view=percent"><i class="fa fa-users" aria-hidden="true"></i> How crowded is O'Neill right now?</a>
+        </div> <!-- library-hours-container -->
+
+        <div class="col-12 pt-3 pt-md-0 occupancy-link">
+            <a href="https://app.safespace.io/api/display/live-occupancy/f7b3db8a?view=percent"><i class="fa fa-users" aria-hidden="true"></i> How crowded is O'Neill right now?</a>
+        </div> <!-- occupancy-link -->
     </div>
-</div>
-<div class="row bottom_row">
+</div> <!-- row -->
+
+<div class="row find-more-link">
     <div class="more">
-        <a href="https://libguides.bc.edu/hours">See all hours</a>
-        <i class="fa fa-arrow-circle-o-right fa-lg" aria-hidden="true"></i> 
+        <a href="https://libguides.bc.edu/hours" id="mm-more-see-all-hours">See all hours 
+            <i class="fa fa-arrow-circle-o-right fa-lg" aria-hidden="true"></i>
+        </a>
     </div>
-</div>
+</div> <!-- row -->
+
+<!-- END Hours menu dropdown -->

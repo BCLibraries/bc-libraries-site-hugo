@@ -1,17 +1,18 @@
 <!-- QUICK LINKS -->
-<div class="column-sub-item aal-boxes-horizontal-layout" id="aal-home" data-tag="ga-tag">
+<div class="" id="aal-home" data-tag="ga-tag">
     
     <h2>Ask A Librarian</h2>
 
     <p>We can help you locate library resources, connect with a subject librarian, or find support at any stage of your research.</p>
 
-    <div class="row aal-boxes">
-        <div class="col-md-4 col-sm-4 aal-box-item">
-            <div class="aal-box aal-box-small chat-box panel panel-default">
+    <div class="row aal-boxes gy-4">
+        {{/*
+        <div class="col-md-4 col-4 aal-box-item d-none">
+            <div class="aal-box aal-box-small chat-box panel panel-default d-none">
                 <div class="panel-body">
                     <div class="media">
                         <div class="media-left">
-                            <a href="#" class="aal-icon chat-icon-link"><i class="fa fa-comment fa-fw" aria-hidden="true"></i><div class="accessibility-text">Chat With Us</div></a>
+                            <a href="#" class="aal-icon chat-icon-link"><i class="fa fa-comment fa-fw" aria-hidden="true"></i><div class="visually-hidden">Chat With Us</div></a>
                         </div>
                         
                         <div class="media-body">
@@ -37,13 +38,84 @@
                 </div>
             </div>
         </div>
+        */}}
+
+        {{/* Chat With Us card */}}
+        <div class="col-lg-4 col-md-12 col-12 aal-box">
+            <div class="col">
+                
+                <!-- cs-bostoncoll@chat.libraryh3lp.com --> 
+                <div class="libraryh3lp" jid="cs-bostoncoll@chat.libraryh3lp.com" style="display: block;">
+                    <a class="card-link-wrapper" href="#" onclick="window.open('https://libraryh3lp.com/chat/cs-bostoncoll@chat.libraryh3lp.com?skin=29500&amp;title=Boston+College&amp;sounds=1', 'chat', 'resizable=1,width=320,height=300'); return false;" style="cursor: pointer;">
+                        <div class="card">
+                            <div class="row g-1 flex-grow-1">
+                                <div class="col-auto aal-icon-wrapper">
+                                    <div class="aal-icon aal-icon-chat"><i class="fa fa-comment fa-fw" aria-hidden="true"></i>
+                                        <div class="visually-hidden">Chat with Us</div>
+                                    </div>
+                                </div>
+                                <div class="col aal-metadata">
+                                    <div class="card-body">
+                                        <p class="card-title">Chat with us</p>
+                                        <p class="card-text">Ask a question 24/7 and a librarian from BC or another institution will help you.</p>
+                                    </div> <!-- card-body -->
+                                </div> <!-- aal-metadata -->
+                            </div> <!-- row -->
+                        </div> <!-- card -->
+                    </a> <!-- card-link-wrapper -->
+                </div> <!-- libraryh3lp; cs-bostoncoll -->
+
+                <!-- ajcu-consortium@chat.libraryh3lp.com --> 
+                <div class="libraryh3lp" jid="ajcu-consortium@chat.libraryh3lp.com" style="display: none;">
+                    <a class="card-link-wrapper" href="#" onclick="window.open('https://libraryh3lp.com/chat/ajcu-consortium@chat.libraryh3lp.com?skin=29500&amp;title=Boston+College/AJCU+Librarians&amp;profile=cs-bostoncoll', 'chat', 'resizable=1,width=320,height=300'); return false;" style="cursor: pointer;">
+                        <div class="card">
+                            <div class="row g-1 flex-grow-1">
+                                <div class="col-auto aal-icon-wrapper">
+                                    <div class="aal-icon aal-icon-chat"><i class="fa fa-comment fa-fw" aria-hidden="true"></i>
+                                        <div class="visually-hidden">Chat with Us</div>
+                                    </div>
+                                </div>
+                                <div class="col aal-metadata">
+                                    <div class="card-body">
+                                        <p class="card-title">Chat with us</p>
+                                        <p class="card-text">Ask a question 24/7 and a librarian from BC or another institution will help you.</p>
+                                    </div> <!-- card-body -->
+                                </div> <!-- aal-metadata -->
+                            </div> <!-- row -->
+                        </div> <!-- card -->
+                    </a> <!-- card-link-wrapper -->
+                </div> <!-- libraryh3lp; ajcu-consortium -->
+
+                <!-- ajcu-chatstaff@chat.libraryh3lp.com --> 
+                <div class="libraryh3lp" jid="ajcu-chatstaff@chat.libraryh3lp.com" style="display: none;">
+                    <a class="card-link-wrapper" href="#" onclick="window.open('https://libraryh3lp.com/chat/ajcu-chatstaff@chat.libraryh3lp.com?skin=29500&amp;title=ChatStaff+Librarians&amp;profile=cs-bostoncoll', 'chat', 'resizable=1,width=320,height=300'); return false;" style="cursor: pointer;">
+                        <div class="card">
+                            <div class="row g-1 flex-grow-1">
+                                <div class="col-auto aal-icon-wrapper">
+                                    <div class="aal-icon aal-icon-chat"><i class="fa fa-comment fa-fw" aria-hidden="true"></i>
+                                        <div class="visually-hidden">Chat with Us</div>
+                                    </div>
+                                </div>
+                                <div class="col aal-metadata">
+                                    <div class="card-body">
+                                        <p class="card-title">Chat with us</p>
+                                        <p class="card-text">Ask a question 24/7 and a librarian from BC or another institution will help you.</p>
+                                    </div> <!-- card-body -->
+                                </div> <!-- aal-metadata -->
+                            </div> <!-- row -->
+                        </div> <!-- card -->
+                    </a> <!-- card-link-wrapper -->
+                </div> <!-- libraryh3lp; ajcu-chatstaff -->
+            </div> <!-- col -->
+        </div> <!-- aal-box-item -->
     
-        <div class="col-md-4 col-sm-4 aal-box-item">
+        {{/*
+        <div class="col-md-4 col-4 aal-box-item d-none">
             <div class="aal-box aal-box-small panel panel-default">
                 <div class="panel-body">
                     <div class="media">
                         <div class="media-left">
-                            <a href="https://libguides.bc.edu/ask-a-librarian/email-us" class="aal-icon email-icon-link"><i class="fa fa-envelope fa-fw" aria-hidden="true"></i><div class="accessibility-text">Email Us</div></a>
+                            <a href="https://libguides.bc.edu/ask-a-librarian/email-us" class="aal-icon email-icon-link"><i class="fa fa-envelope fa-fw" aria-hidden="true"></i><div class="visually-hidden">Email Us</div></a>
                         </div>
                         
                         <div class="media-body">
@@ -57,13 +129,38 @@
                 </div>
             </div>
         </div>
+        */}}
+
+        {{/* Email Us card */}}
+        <div class="col-lg-4 col-md-12 col-12 aal-box">
+            <div class="col">
+                <a class="card-link-wrapper" href="https://libguides.bc.edu/ask-a-librarian/email-us">
+                    <div class="card">
+                        <div class="row g-1 flex-grow-1">
+                            <div class="col-auto aal-icon-wrapper">
+                                <div class="aal-icon aal-icon-email"><i class="fa fa-envelope fa-fw" aria-hidden="true"></i>
+                                    <div class="visually-hidden">Email Us</div>
+                                </div>
+                            </div>
+                            <div class="col aal-metadata">
+                                <div class="card-body">
+                                    <p class="card-title">Email us</p>
+                                    <p class="card-text">Send us a question and we'll get back to you within a day.</p>
+                                </div> <!-- card-body -->
+                            </div> <!-- aal-metadata -->
+                        </div> <!-- row -->
+                    </div> <!-- card -->
+                </a> <!-- card-link-wrapper -->
+            </div> <!-- col -->
+        </div> <!-- aal-box-item -->
     
-        <div class="col-md-4 col-sm-4 aal-box-item">
+        {{/*
+        <div class="col-md-4 col-4 aal-box-item d-none">
             <div class="aal-box aal-box-small panel panel-default">
                 <div class="panel-body">
                     <div class="media">
                         <div class="media-left">
-                            <a href="https://libguides.bc.edu/ask-a-librarian/subject-librarians" class="aal-icon meet-icon-link"><i class="fa fa-user fa-fw" aria-hidden="true"></i><div class="accessibility-text">Meet With Us</div></a>
+                            <a href="https://libguides.bc.edu/ask-a-librarian/subject-librarians" class="aal-icon meet-icon-link"><i class="fa fa-user fa-fw" aria-hidden="true"></i><div class="visually-hidden">Meet With Us</div></a>
                         </div>
                         
                         <div class="media-body">
@@ -77,13 +174,37 @@
                 </div>
             </div>
         </div>
+        */}}
 
-        {{/*<div class="col-md-3 col-sm-6 aal-box-item">
+        {{/* Meet With Us card */}}
+        <div class="col-lg-4 col-md-12 col-12 aal-box">
+            <div class="col">
+                <a class="card-link-wrapper" href="https://libguides.bc.edu/ask-a-librarian/subject-librarians">
+                    <div class="card">
+                        <div class="row g-1 flex-grow-1">
+                            <div class="col-auto aal-icon-wrapper">
+                                <div class="aal-icon aal-icon-meet"><i class="fa fa-user fa-fw" aria-hidden="true"></i>
+                                    <div class="visually-hidden">Meet With Us</div>
+                                </div>
+                            </div>
+                            <div class="col aal-metadata">
+                                <div class="card-body">
+                                    <p class="card-title">Meet With us</p>
+                                    <p class="card-text">Request an appointment in person or online with a subject librarian.</p>
+                                </div> <!-- card-body -->
+                            </div> <!-- aal-metadata -->
+                        </div> <!-- row -->
+                    </div> <!-- card -->
+                </a> <!-- card-link-wrapper -->
+            </div> <!-- col -->
+        </div> <!-- aal-box-item -->
+
+        {{/*<div class="col-md-3 col-6 aal-box-item">
             <div class="aal-box aal-box-small panel panel-default">
                 <div class="panel-body">
                     <div class="media">
                         <div class="media-left">
-                            <a href="https://libguides.bc.edu/ask-a-librarian/locations" id="visit-icon-link" class="aal-icon"><i class="fa fa-map-marker fa-fw" aria-hidden="true"></i><div class="accessibility-text">Visit Us</div></a>
+                            <a href="https://libguides.bc.edu/ask-a-librarian/locations" id="visit-icon-link" class="aal-icon"><i class="fa fa-map-marker fa-fw" aria-hidden="true"></i><div class="visually-hidden">Visit Us</div></a>
                         </div>
                         <div class="media-body">
                             <h3 class="media-heading">Visit us</h3>

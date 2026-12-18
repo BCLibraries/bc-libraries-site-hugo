@@ -1,62 +1,30 @@
-{{/*
-<div class="container-fluid" id="services-highlight-container">
-    <div class="container">
-        <div class="row">
-            {{ partial "homepage/top-column/services-highlight.html" . }}
+<div class="container pt-4" id="top-columns">
+    <div class="row">
+        {{/* BEGIN left column */}}
+        <div class="col-lg-3 col-md-4 col-12" id="quicklink-container">
+            {{ partial "homepage/top-column/quicklinks.html" . }}
         </div>
-    </div>
-</div>
-*/}}
+        {{/* END left column */}}
 
-<div class="container-fluid-xyz" id="top-columns">
-    <div class="container">
-        <div class="column-items">
-            <div class="row">
-
-            {{/* BEGIN left column */}}
-                <div class="col-md-3 col-sm-12 col-xs-12" id="quicklink-container">
-                    {{ partial "homepage/top-column/quicklinks.html" . }}
-                </div>
-            {{/* END left column */}}
-
-            {{/* BEGIN right column */}}
-                <div class="col-md-9 col-sm-12 col-xs-12" id="aal-home-container">
-                    {{ partial "homepage/top-column/ask-a-librarian.html" . }}
-                </div>
-
-                <div class="col-md-9 col-sm-12 col-xs-12" id="location-hours-container">
-                    {{ partial "homepage/top-column/location-hours.html" . }}
-                </div>
-                {{/*<div class="col-md-9 col-sm-8 col-xs-12" id="at-a-glance-container">
-                    {{ partial "homepage/top-column/at-a-glance.html" . }}
-                </div>*/}}
-
-                {{/*<div class="col-md-9 col-sm-12 col-xs-12" id="featured-tip-container">
-                    {{ partial "homepage/top-column/highlights/virtual-services-highlight.html" . }}
-                </div>*/}}
-
-                {{/* large welcome-back message */}}
-                {{/*
-                <div class="col-md-9 col-sm-12 col-xs-12" id="welcome-back-students-container">
-                    {{ partial "homepage/top-column/alerts/welcome-back-students.html" . }}
-                </div>
-                */}}
-
-                {{/* featured tips box */}}
-                {{/*
-                <div class="col-md-9 col-sm-12 col-xs-12" id="featured-tip-container">
-                    {{ partial "homepage/top-column/featured-tips/landing.html" . }}
-                </div>
-                */}}
-
-                {{/* alert box for swapping out featured tips */}}
-                {{/*
-                <div class="col-md-9 col-sm-12 col-xs-12" id="featured-tip-container">
-                    {{ partial "homepage/top-column/alerts/special-oneill-hours-exams-upcoming.html" . }}
-                </div>
-                */}}
-            {{/* END right column */}}
+        {{/* BEGIN right column */}}
+        <div class="col-lg-9 col-md-8 col-12">
+            <div id="aal-home-container" class="pt-4 pt-lg-0 pt-md-0 pt-sm-4">
+                {{ partial "homepage/top-column/ask-a-librarian.html" . }}
             </div>
-        </div>      
+            {{/* Display this container only on large screens */}}
+            <div id="location-hours-container" class="pt-5 d-none d-lg-flex d-md-none">
+                {{/* BEGIN location-hours */}}
+                {{ partial "homepage/top-column/location-hours.html" . }}
+            </div>
+        </div>
+
+        {{/* Hide this container on large screens and show otherwise */}}
+        <div class="d-flex d-lg-none col-12">
+            <div id="location-hours-container" class="pt-5">
+                {{/* BEGIN location-hours */}}
+                {{ partial "homepage/top-column/location-hours.html" . }}
+            </div>
+        </div>
+        {{/* END right column */}}
     </div>
 </div>

@@ -1,0 +1,71 @@
+@use 'variables/colors' as *;
+
+#aal-home {
+    display: flex;
+    flex-flow: column;
+}
+
+.aal-boxes {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.aal-box {
+    display: flex;
+    background-color: transparent;
+
+    .card {
+        background-color: $very-very-light-gray;
+    }
+}
+
+.aal-icon {
+    font-size: 2.25rem; // 36px
+    color: $white-text;
+    display: block;
+    line-height: 1; 
+    width: 3.5rem; // 56px
+    border-radius: .375rem; // 6px
+    transition: background-color .4s ease-in-out;
+    margin: .5rem 0 .5rem .5rem; // 8px 0 8px 8px
+
+    i {
+        padding: .625rem; // 10px
+        width: 100%;
+        color: $white-text;
+        font-weight: 400;
+    }
+
+    &.aal-icon-email {
+        background-color: #a25729;
+    }
+
+    &.aal-icon-chat {
+        background-color: $bc-brand-gold; // #b29d6c
+    }
+
+    &.aal-icon-meet {
+        background-color: $bc-brand-library-blue; // #204375
+    }
+
+    &.aal-icon-visit {
+        background-color: $bc-primary-light-gold; // #dccaa0
+    }
+}
+
+
+// Large format AAL boxes
+.aal-box-large {
+    .card {
+        .card-body {
+            .card-title {
+                font-size: 1.25rem; // 20px
+            }
+        }
+    }
+
+    .aal-icon {
+        font-size: 5rem; // 80px
+        width: 6.25rem; // 104px
+    }
+}

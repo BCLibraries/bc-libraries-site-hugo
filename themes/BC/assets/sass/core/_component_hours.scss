@@ -1,0 +1,65 @@
+.table-hours {
+    padding-bottom: .25rem;
+
+    table {
+        margin-bottom: .25rem;
+        border: none;
+    
+        a {
+            cursor: pointer;
+        }
+
+        td, th {
+            padding: .25rem;
+        }
+    }
+
+    /*.table-bordered {
+        border-top: none;
+    }*/
+
+    .twenty-four-hours-notice {
+        margin-left: 1em;
+        margin-bottom: 4px;
+        background-color: #204375;
+    }
+}
+
+// Show this notice if one of the hours has an asterisk
+.onl-asterisk-notice {
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+    display: none;
+
+    &.visible {
+        display: block;
+    }
+}
+
+.lib-hours__id-requirement-notice {
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 0.5rem;
+}
+
+.gargan-hall-notice {
+    font-size: .9em;
+    margin-left: 0;
+}
+
+.alert-hours {
+    padding: .5rem 1rem;
+    font-weight: 400;
+    margin-bottom: .5rem;
+
+    a {
+        color: darkslateblue;
+        font-weight: 700;
+
+        &:hover {
+            color: darkslateblue;
+            font-weight: 700;
+        }
+    }
+}

@@ -14,13 +14,13 @@
 
         {{ partial "homepage/news/news-row.html" . }}
 
-        {{/* partial "homepage/featured-librarian.html" . */}}
-
-        {{/* partial "homepage/explore-collections.html" . */}}
-
-        {{/* partial "homepage/socialmedia-highlight.html" . */}}
-
         {{/* Hide the following bars
+
+        <!-- {{ partial "homepage/featured-librarian.html" . }} -->
+
+        <!-- {{ partial "homepage/explore-collections.html" . }} -->
+
+        <!-- {{ partial "homepage/socialmedia-highlight.html" . }} -->
 
         <!--{{ partial "homepage/services-highlight.html" . }}-->
 
@@ -54,11 +54,11 @@
             /* Fixes IE/Edge issue with forEach() not supporting nodeList */
 
             /* object returned from document.querySelectorAll */
-            function makeQuickLinkBoxesClickable() {
+            /*function makeQuickLinkBoxesClickable() {
                 $(".quick-link-block").click(function (evt) {
                     window.location = $(this).find("a").attr("href");
                 });
-            }
+            }*/
 
             function onlineOnlyPopover() {
                 var tooltip_options = {
@@ -67,8 +67,28 @@
                 $('.whats-this').popover(tooltip_options);
             }
 
-            run_on_ready(makeQuickLinkBoxesClickable);
+            function locationHoursHasComma() {
+                const lib_hours_elements = document.querySelectorAll('.card-link-wrapper .lib-hours__hours');
+
+                const callback = (mutationsList) => {
+                    for (const mutation of mutationsList) {
+                        if (mutation.type === 'childList' || mutation.type === 'characterData') {
+                            // console.log('Text changed to:', mutation.target.textContent);
+                            if (mutation.target.textContent.includes(', ')) {
+                                mutation.target.classList.add('has-comma');
+                            }
+                        }
+                    }
+                };
+                const observer = new MutationObserver(callback);
+                lib_hours_elements.forEach(element => {
+                    observer.observe(element, { childList: true, characterData: true, subtree: true });
+                });
+            }
+
+            //run_on_ready(makeQuickLinkBoxesClickable);
             run_on_ready(onlineOnlyPopover);
+            run_on_ready(locationHoursHasComma);
         })();
     </script>
 {{ end }}

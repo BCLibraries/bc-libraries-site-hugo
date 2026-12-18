@@ -1,16 +1,20 @@
-// Styles used on library.bc.edu.
-@import 'variables/colors';
+@charset "utf-8";
 
-@import 'refresh_clean';
-@import 'megamenu_clean';
-@import 'footer_clean';
-@import 'refresh_content_rows';
-@import 'notification';
-@import 'homepage';
-@import 'homepage-alternate-header';
-@import 'beta-button';
-@import 'exhibit-refresh';
-@import 'facpub-refresh';
-@import 'social-media-highlight';
-@import 'bento';
-@import 'news';
+@use 'variables/colors';
+
+@use 'bootstrap_base';
+
+@use 'core';
+
+@use 'homepage';
+
+// Page stylesheets
+//
+@import 'page_bs5_bento';
+@import 'page_bs5_faculty_publication';
+@import 'page_bs5_exhibits';
+@import 'page_bs5_news';
+
+// Print stylesheet
+//
+@import 'print_bs5';
