@@ -5,9 +5,9 @@ $(document).ready(function(){
 
     const oldEditPathLG = window.location.pathname.includes('admin_c.php');
     const newEditPathLG = window.location.pathname.includes('/libguides/guides/edit');
-    
-    const DEBUG = true;
-    
+
+    const DEBUG = false;
+
     class WidgetManager {
         constructor(args) {
             const {script_version, script_date, widget_container_id} = args;
