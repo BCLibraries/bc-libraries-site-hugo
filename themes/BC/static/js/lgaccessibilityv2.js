@@ -526,7 +526,8 @@ $(document).ready(function(){
         // register tests with the manager object
         testManager.register(testAltText);
         testManager.register(testFormatting);
-        testManager.register(testHTMLTable);
+        // Needs further testing for tabbed boxes
+        // testManager.register(testHTMLTable);
 
         // method to list all tests in the manager object
         testManager.listAllTests();
