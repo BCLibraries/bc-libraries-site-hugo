@@ -270,14 +270,17 @@ $(document).ready(function(){
 
             // append info message
             // TODO: Don't show the same message for every test
-            let errorInfoMessage = this.falsePositiveHTMLGenerator("https://libguides.bc.edu/guidestandards/accessibility", "LibGuides Accessibility Best Practices");
+            let guideURL = "https://libguides.bc.edu/guidestandards/accessibility";
+            let messageTitle = "LibGuides Accessibility Best Practices";
+            let errorInfoMessage = this.falsePositiveHTMLGenerator(guideURL, messageTitle);
             test_results.append(errorInfoMessage);
 
             this.disableAccordion(false);
         }
 
         falsePositiveHTMLGenerator(linkURL, linkLabel){
-            return `<p class='test-help'><i class='fa fa-info-circle' aria-hidden='true'></i> <a target='_blank' href='${linkURL}'>${linkLabel}</a> | Find a False Positive? <a href='https://bostoncollege.atlassian.net/wiki/spaces/UL/pages/58659308/LibGuides+Accessibility+Widget#Known-issues' target='_blank'>Check known issues</a></p>`;
+            let wikiURL = "https://bostoncollege.atlassian.net/wiki/spaces/UL/pages/58659308/LibGuides+Accessibility+Widget#Known-issues";
+            return `<p class='test-help'><i class='fa fa-info-circle' aria-hidden='true'></i> <a target='_blank' href='${linkURL}'>${linkLabel}</a> | Find a False Positive? <a href='${wikiURL}' target='_blank'>Check known issues</a></p>`;
         }
     }
 
@@ -532,7 +535,9 @@ $(document).ready(function(){
             testManager.runAllTests();
 
             // update widget status message
-            accessibilityTestWidget.updateStatusMessage("<h4>Press the button again to rerun the acessibility tests.</h4><p>All tests have completed. Click on each header for additional information for that test.</p>")
+            let updateTitle = "Press the button again to rerun the accessibility tests.";
+            let updateMessage = "All tests have completed. Click on each header for additional information for that test.";
+            accessibilityTestWidget.updateStatusMessage("<h4>" + updateTitle + "</h4><p>" + updateMessage + "</p>")
 
             $(this).html("Rerun all tests");
 
