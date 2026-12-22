@@ -1,11 +1,19 @@
 @mixin sidenav-hover-gold() {
     background: $bc-brand-gold;
     color: $black-text;
+
+    i {
+        color: $black-text;
+    }
 }
 
 @mixin sidenav-hover-gray() {
     background: #726158;
     color: $white-text;
+
+    i {
+        color: $white-text;
+    }
 }
 
 #s-lg-guide-tabs {
